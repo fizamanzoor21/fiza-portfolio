@@ -44,11 +44,10 @@ body::before {
   position:relative; z-index:10;
   background:linear-gradient(90deg,#7b61ff,#00c8ff,#7b61ff);
   background-size:200% 100%;
-  animation:gradShift 4s linear infinite;
-  padding:9px 0; overflow:hidden;
+  padding:9px 0; overflow:hidden; height:38px; display:flex; align-items:center;
 }
 @keyframes gradShift { to{background-position:-200% 0} }
-.fl-inner { display:flex; align-items:center; white-space:nowrap; animation:marquee 20s linear infinite; }
+.fl-banner-track { display:flex; align-items:center; white-space:nowrap; animation:marquee 20s linear infinite; flex-shrink:0; width:max-content; }
 @keyframes marquee { from{transform:translateX(0)} to{transform:translateX(-50%)} }
 .fl-item {
   display:inline-flex; align-items:center; gap:18px; padding:0 36px;
@@ -319,7 +318,7 @@ footer p { font-family:'Fragment Mono',monospace; font-size:.58rem; color:var(--
 
 <!-- SCROLLING FREELANCE BANNER -->
 <div class="fl-banner">
-  <div class="fl-inner">
+  <div class="fl-banner-track">
     <div class="fl-item"><div class="fl-dot"></div>Currently Available for Freelance Work</div>
     <div class="fl-item"><div class="fl-dot"></div>Full-Stack Web Development</div>
     <div class="fl-item"><div class="fl-dot"></div>ML &amp; AI Engineering</div>
